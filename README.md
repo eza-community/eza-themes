@@ -89,6 +89,14 @@ Themes for [eza](https://github.com/eza-community/eza).
 
 <img src="imgs/kanagawa-lotus.png" alt="kanagawa lotus theme" width="500" />
 
+- [Heritage Holi Night](themes/heritage-holi-night.yml): Dark theme in the gulal colours of Holi, the Indian festival of colours, from [Heritage Themes](https://github.com/heritage-themes/heritage-themes), whose [releases](https://github.com/heritage-themes/heritage-themes/releases/latest) carry its 63 other eza themes.
+
+<img src="imgs/heritage-holi-night.png" alt="heritage holi night theme" width="500" />
+
+- [Heritage Holi Day](themes/heritage-holi-day.yml): Light theme in the gulal colours of Holi, from [Heritage Themes](https://github.com/heritage-themes/heritage-themes).
+
+<img src="imgs/heritage-holi-day.png" alt="heritage holi day theme" width="500" />
+
 ## Installation
 
 On Linux, simply clone the repository somewhere and symlink a theme to

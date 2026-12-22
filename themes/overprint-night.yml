@@ -1,0 +1,30 @@
+colourful: true
+
+filekinds:
+  normal: {foreground: "#f4f0f5"}
+  directory: {foreground: "#bb9af7", is_bold: true}
+  symlink: {foreground: "#85cdc7"}
+  executable: {foreground: "#9ece6a", is_bold: true}
+
+file_type:
+  image: {foreground: "#dfbbfb"}
+  video: {foreground: "#c59ce7"}
+  music: {foreground: "#ff9e64"}
+  lossless: {foreground: "#ff9e64"}
+  document: {foreground: "#7aa2f7"}
+  compressed: {foreground: "#e0af68"}
+  source: {foreground: "#85cdc7"}
+  build: {foreground: "#9ece6a"}
+  temp: {foreground: "#b9b1c2"}
+
+git:
+  new: {foreground: "#9ece6a"}
+  modified: {foreground: "#e0af68"}
+  deleted: {foreground: "#ffa4b2"}
+  renamed: {foreground: "#85cdc7"}
+  conflicted: {foreground: "#ffa4b2", is_bold: true}
+
+date: {foreground: "#b9b1c2"}
+header: {foreground: "#dfbbfb", is_bold: true}
+punctuation: {foreground: "#b9b1c2"}
+broken_symlink: {foreground: "#ffa4b2"}

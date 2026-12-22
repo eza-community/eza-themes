@@ -89,6 +89,10 @@ Themes for [eza](https://github.com/eza-community/eza).
 
 <img src="imgs/kanagawa-lotus.png" alt="kanagawa lotus theme" width="500" />
 
+- [overprint-night](themes/overprint-night.yml): Lilac directories, cyan sources and amber archives on dark terminals.
+
+<img src="imgs/overprint-night.png" alt="Overprint Night theme" width="500" />
+
 ## Installation
 
 On Linux, simply clone the repository somewhere and symlink a theme to
